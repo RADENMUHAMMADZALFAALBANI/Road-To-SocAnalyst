@@ -1,1 +1,53 @@
+Materi 1: Mengenal Sistem Komputer
+1. Apa itu komputer?
+Sebelum masuk ke cybersecurity, kamu harus memahami terlebih dahulu apa yang sebenarnya kita lindungi.
+Komputer adalah perangkat elektronik yang menerima data, memproses data berdasarkan instruksi, menyimpan data, dan menghasilkan informasi.
+Contoh sederhana:
+Ketika kamu membuka browser di laptop:
+1. Kamu memberikan perintah dengan mengklik browser.
+2. Sistem menerima perintah tersebut.
+3. CPU memproses instruksi.
+4. RAM membantu menyediakan ruang kerja untuk program.
+5. Layar menampilkan browser kepadamu.
 
+Dua komponen utama sistem komputer
+Secara fundamental, sistem komputer terdiri dari dua bagian utama.
+
+A. Hardware (Perangkat Keras)
+Semua komponen komputer yang memiliki bentuk fisik dan bisa dilihat atau disentuh.
+Contoh:
+- CPU
+- RAM
+- SSD
+- Motherboard
+- Keyboard
+B. Software (Perangkat Lunak)
+Program atau instruksi yang mengatur komputer agar dapat menjalankan tugas.
+Contoh:
+- Windows
+- Kali Linux
+- Google Chrome
+- Microsoft Word
+- Aplikasi antivirus
+Bayangkan begini:
+
+Hardware adalah tubuh komputer, sedangkan software adalah instruksi yang membuat komponen komputer bekerja sesuai kebutuhan.
+
+3. Bagaimana komputer bekerja?
+Ada empat proses dasar yang perlu kamu kenal.
+
+input(Menerima Data)->Process(Mengelola Data)->output(Menghasilkan Informasi)->Storage(Menyimpan Data)
+
+4. Apa hubungannya dengan SOC Analyst?
+Ini alasan mengapa kita belajar fundamental terlebih dahulu.
+
+Seorang SOC Analyst harus memahami bagaimana sistem komputer bekerja agar bisa mengenali aktivitas yang tidak normal.
+
+Contohnya:
+- CPU tiba-tiba digunakan secara tidak wajar.
+- RAM digunakan oleh proses mencurigakan.
+- Ada program asing yang berjalan.
+- Ada aktivitas akses file yang tidak biasa.
+Kalau kamu tidak memahami proses normal komputer, bagaimana kamu bisa mengenali proses yang mencurigakan?
+
+Itulah alasan kita tidak boleh melewati fundamental.
